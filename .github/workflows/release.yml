@@ -5,8 +5,7 @@ name: Release
 #
 # Publishing uses npm trusted publishing: the package's npm settings name this
 # repository and this file, so no token is stored in GitHub. The dist-tag is
-# "prerelease" for versions like 9.0.0-rc.1, otherwise the `publishConfig.tag`
-# in package.json when it is set, otherwise "latest".
+# "prerelease" for versions like 9.0.0-rc.1, otherwise "latest".
 on:
   push:
     tags: ['v[0-9]+.[0-9]+.[0-9]+*']
@@ -44,7 +43,6 @@ jobs:
             exit 1
           fi
       - name: Publish
-        # npm logs "with tag latest" when publishConfig.tag is set, but publishes to that tag
         run: |
           # versions like 9.0.0-rc.1 go to the "prerelease" tag, not "latest"
           if [[ "$GITHUB_REF_NAME" == *-* ]]; then
