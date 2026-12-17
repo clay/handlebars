@@ -40,7 +40,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "eslint": "^10.13.0",
-    "vite": "8.3.5"
+    "vite": "8.3.7"
   },
   "dependencies": {
     "clay-log": "^1.6.0",
