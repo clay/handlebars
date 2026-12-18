@@ -11,7 +11,7 @@ A collection of helpers and partials for handlebars
 npm install --save clayhandlebars
 ```
 
-Requires Node 26.12.1 or newer. The package has one more build for browsers (`dist/browser.js`, what a bundler picks through the `browser` field): the helpers and partials of this list for the Handlebars runtime, which is how Kiln previews a component. `read` and `yaml` do nothing there.
+Requires Node 26.15.1 or newer. The package has one more build for browsers (`dist/browser.js`, what a bundler picks through the `browser` field): the helpers and partials of this list for the Handlebars runtime, which is how Kiln previews a component. `read` and `yaml` do nothing there.
 
 # Usage
 
